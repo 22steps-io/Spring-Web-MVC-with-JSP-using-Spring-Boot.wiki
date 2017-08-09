@@ -35,4 +35,5 @@ Spring Boot 1.5.6.RELEASE
 
 ## MySQL Database Schema
 Here we shall create a simple database with name kworld and start with a country table in the database. So here are mysql statements to begin with. You can use mysql command line or MySQL Workbench. We have preferred to go with MySQL Workbench 6.1
+
 Follow more at [22steps.io](http://22steps.io/develop-application-using-spring-boot-rest-jpa-hibernate-mysql/)
